@@ -45,7 +45,7 @@ svg{display:block}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:700 1.12rem/1.4 var(--head);white-space:nowrap}
 .brand svg{width:42px;height:42px;flex:none}
 .top nav{display:flex;gap:6px}
-.top nav a{padding:10px 14px;text-decoration:none;border-radius:8px}
+.top nav a{white-space:nowrap;padding:10px 12px;text-decoration:none;border-radius:8px}
 .top nav a:hover{color:var(--yellow)}
 .top-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:600 1.12rem/1 var(--head);text-decoration:none;color:var(--yellow)}
 .top-call svg{width:20px;height:20px}
@@ -133,6 +133,7 @@ footer{border-top:1px solid rgba(255,255,255,.18);padding-block:28px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;color:#dcebe5}
 .bar{display:none}
 
+@media(max-width:1100px){.top nav{display:none}}
 @media(max-width:960px){
   .hero h1{font-size:clamp(1.75rem,7.6vw,3.6rem)}
   .top nav{display:none}
@@ -146,6 +147,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 3
   .steps li:not(:last-child)::after{inset:46px auto 0 auto;inset-inline-start:21px;border-top:0;border-inline-start:3px dashed #8fb0a4}
 }
 @media(max-width:640px){
+  .brand{font-size:clamp(.8rem,3.9vw,1.1rem);gap:10px}
   body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   .top .wrap{min-height:64px}
   .top-call{display:none}
